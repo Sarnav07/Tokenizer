@@ -1,0 +1,14 @@
+[project]
+name = "tokenizer"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "regex>=2026.12.19",
+    "tiktoken>=0.14.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.7.0",
+]
