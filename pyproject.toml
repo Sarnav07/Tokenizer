@@ -4,6 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
     "regex>=2026.12.19",
+    "sentencepiece>=0.2.3",
     "tiktoken>=0.14.0",
 ]
 
